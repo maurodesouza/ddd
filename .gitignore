@@ -12,6 +12,7 @@ build/
 .next/
 out/
 .turbo/
+target/
 
 # Cache
 .cache/
